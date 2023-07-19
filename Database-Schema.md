@@ -12,7 +12,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-## `follows`
+## `followers`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|

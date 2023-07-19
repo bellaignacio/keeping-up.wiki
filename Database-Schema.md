@@ -1,3 +1,5 @@
+https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
+
 ## `users`
 
 | column name | data type | details                   |
@@ -48,12 +50,10 @@
 | name        | string    | not null              |
 | description        | string    |               |
 | list_id      | integer   | not null, foreign key |
-| user_id      | integer   | not null, foreign key |
 | is_complete | boolean | not null, default=false |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* `user_id` references `users` table
 * `list_id` references `lists` table
 
 ## `comments`

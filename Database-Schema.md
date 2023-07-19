@@ -7,6 +7,7 @@
 | username    | string    | not null                  |
 | name        | string    | not null                  |
 | bio         | string    | not null                  |
+| is_public | boolean | not null |
 | hashed_password | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
@@ -24,6 +25,20 @@
 | updated_at  | datetime  | not null              |
 
 * `user_id` references `users` table
+
+## `list_items`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| description        | string    | not null              |
+| list_id      | integer   | not null, foreign key |
+| is_complete | boolean | not null |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* `list_id` references `lists` table
 
 ## `comments`
 

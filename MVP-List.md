@@ -34,5 +34,7 @@ KeepingUp, an Instagram-style clone, is a website for users to share their curre
 
 ## 6. Bonus Features
 
-* Users can search for lists by genre
-* Users can "level-up" or earn badges by completing lists
+* Users can send pokes to remind other users to keep up with their lists.
+* Users can search for lists by genre.
+* Users can "level-up" or earn badges by completing lists.
+* Users can like comments.

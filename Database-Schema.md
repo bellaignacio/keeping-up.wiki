@@ -48,7 +48,7 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| description        | string    | not null              |
 | list_id      | integer   | not null, foreign key |
 | is_complete | boolean | not null, default=false |
 | created_at  | datetime  | not null              |

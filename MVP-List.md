@@ -27,15 +27,16 @@ KeepingUp, an Instagram-style clone, is a website for users to share their curre
 * Logged in users can remove their own like from lists.
 * All users can see how many users have liked a list.
 
-## 5. Favorites
+## 5. Followings
 
-* Logged in users can add lists to their favorites.
-* Logged in users can remove lists from their favorites.
+* Logged in users can follow/unfollow other users.
+* Logged in users can remove followers.
+* Logged in users can view their following and follower lists.
 
 ## 6. Bonus Features
 
 * Users can further customize the styling of their lists (color, font, checkbox vs. strikethrough, ordered vs. unordered, custom markers)
-* Users can easily create/copy a list from their favorites.
 * Users can form groups to complete lists simultaneously.
+* Users can easily create/copy a list from other users.
 * Users can search for lists by genre.
 * Users can send pokes to remind other users to keep up with their lists.

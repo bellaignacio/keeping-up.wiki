@@ -34,7 +34,7 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title        | string    | not null              |
-| description        | string    | not null              |
+| caption        | string    | not null              |
 | image_url        | string    |               |
 | order        | string    | not null              |
 | user_id      | integer   | not null, foreign key |

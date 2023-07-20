@@ -84,16 +84,3 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 
 * `user_id` references `users` table
 * `list_id` references `lists` table
-
-## `favorites`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| user_id        | integer   | not null, foreign key |
-| list_id   | integer   | not null, foreign key           |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
-
-* `user_id` references `users` table
-* `list_id` references `lists` table

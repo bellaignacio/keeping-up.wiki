@@ -38,13 +38,13 @@
 
 ### Deleting Likes
 
-## Favorites
+## Followings
 
-### Creating Favorites
+### Creating Followings
 
-### Viewing Favorites
+### Viewing Followings
 
-### Updating Favorites
+### Updating Followings
 
-### Deleting Favorites
+### Deleting Followings
 

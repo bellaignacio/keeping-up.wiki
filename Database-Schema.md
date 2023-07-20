@@ -1,3 +1,5 @@
+https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
+
 ## `users`
 
 | column name | data type | details                   |

@@ -15,7 +15,7 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-## `followers`
+## `followings`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|

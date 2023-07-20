@@ -33,12 +33,10 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| title        | string    | not null              |
 | description        | string    | not null              |
 | image_url        | string    |               |
 | order        | string    | not null              |
-| text_decoration        | string    | not null              |
-| theme_color | string | not null |
 | user_id      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
@@ -53,6 +51,33 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 | name        | string    | not null              |
 | list_id      | integer   | not null, foreign key |
 | is_complete | boolean | not null, default=false |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* `list_id` references `lists` table
+
+## `list_styles`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| list_id      | integer   | not null, foreign key |
+| title_font | string | |
+| title_size | string | | 
+| title_style | string | |
+| title_weight | string | |
+| title_color | string | |
+| title_align | string | |
+| li_font | string | |
+| li_size | string | |
+| li_style | string | |
+| li_weight | string | |
+| li_color | string | |
+| li_marker | string | |
+| li_completed_style | string | |
+| li_completed_weight | string | |
+| li_completed_color | string | |
+| li_completed_decoration | string | |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 

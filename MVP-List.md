@@ -35,6 +35,7 @@ KeepingUp, an Instagram-style clone, is a website for users to share their curre
 
 ## 6. Bonus Features
 
+* Users must wait for their follow request to be accepted by the other user.
 * Users can form groups to complete lists simultaneously.
 * Users can easily create/copy a list from other users.
 * Users can search for lists by genre.

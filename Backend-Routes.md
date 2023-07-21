@@ -1,0 +1,62 @@
+## Authentication
+
+* An unregistered user can sign up for an account. After successful registration, a session is established.
+  * `POST /api/auth/signup`
+* A registered user can log in to their existing account, establishing a session.
+  * `POST /api/auth/login`
+* A logged in user can log out, ending the session.
+  * `POST /api/auth/logout`
+
+## Users
+
+* A logged in user can view all public users.
+  * `GET /api/users/public`
+* A logged in user can view all users they follow.
+  * `GET /api/users/following`
+* A logged in user can view all users that follow them.
+  * `GET /api/users/followers`
+* A logged in user can view a single user.
+  * `GET /api/users/:user_id`
+
+## Lists
+
+* A logged in user can create a new list.
+  * `POST /api/lists`
+* A logged in user can update their own list.
+  * `PUT /api/lists/:list_id`
+* A logged in user can delete their own list.
+  * `DELETE /api/lists/:list_id`
+* A logged in user can view all public lists.
+  * `GET /api/lists/public`
+* A logged in user can view all lists of users they follow.
+  * `GET /api/lists/following`
+* A logged in user can view a single list.
+  * `GET /api/lists/:list_id`
+
+## Comments
+
+* A logged in user can create a new comment.
+  * `POST /api/comments/:list_id`
+* A logged in user can update their own comment.
+  * `PUT /api/comments/:comment_id`
+* A logged in user can delete their own comment.
+  * `DELETE /api/comments/:comment_id`
+* A logged in user can view a single list's comments.
+  * `GET /api/comments/:list_id`
+
+## Likes
+
+* A logged in user can like a list.
+  * `POST /api/likes/:list_id`
+* A logged in user can unlike a list.
+  * `DELETE /api/likes/:list_id`
+* A logged in user can view all likes of a single list.
+  * `GET /api/likes/:list_id`
+
+## Followings
+
+* A logged in user can follow another user.
+  * `POST /api/follows/:user_id`
+* A logged in user can unfollow another user.
+  * `DELETE /api/follows/:user_id`
+

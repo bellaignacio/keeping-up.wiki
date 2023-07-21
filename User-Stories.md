@@ -58,19 +58,20 @@
 ### Updating Lists
 
 * As a logged in user, I want to update any list of my own.
-* When I'm on the `/:username` page:
+* When I'm on any list modal of my own:
   * I can toggle completion of list items.
+  * I can click a button to edit the list.
 * When I'm on the `/lists/:id/edit` page:
   * I can change the title and caption for my list.
   * I can upload a new image to set as the background image of my list.
-  * I can add/remove/change/reorder items in my list.
-  * I can change the style of the title and list items inside of a text editor.
+  * I can add/remove/change/reorder(?) items in my list.
+  * I can change the style of the title and list items inside of text editors.
 
 ### Deleting Lists
 
 * As a logged in user, I want to delete any list of my own.
-* When I'm on the `/lists/:id/edit` page:
-  * I can delete my list.
+* When I'm on any list modal of my own:
+  * I can click a button to delete the list.
 
 ## Comments
 
@@ -79,44 +80,65 @@
 * As a logged in user, I want to add comments to any list of my own or of any user I follow.
 * When I'm on the `/` page:
   * I can add comments to any of the lists of users that I am following.
-* When I'm on the `/:username` page:
-  * I can add comments to any of the lists of a single user that I am following.
-  * I can add comments to any of my lists.
+* When I'm on any list modal of my own or of any user that I follow:
+  * I can add comments to any of the lists.
 
 ### Viewing Comments
 
 * As a logged in user, I want to see all the comments of any list of my own or of any user that I follow.
-* When I'm on the `/` page:
-  * I can see comments of any of the lists of users that I am following.
-* When I'm on the `/:username` page:
-  * I can see comments of any of the lists of a single user that I am following.
-  * I can see comments of any of my lists.
+* When I'm on any list modal of my own or of any user that I follow:
+  * I can see all comments of any of the lists.
 
 ### Updating Comments
 
 * As a logged in user, I want to update any comment of my own.
-* When I'm on the `/` or `/:username` page:
+* When I'm on any list modal of my own or of any user that I follow:
   * I can edit comments on a clearly laid out form in-place of the original comment.
 
 ### Deleting Comments
 
 * As a logged in user, I want to delete any comment of my own.
-* When I'm on the `/` or `/:username` page:
-  * I can delete comments with an easy to find Delete button.
+* When I'm on any list modal of my own or of any user that I follow:
+  * I can delete comments with an easy to find button.
 
 ## Likes
 
 ### Creating Likes
 
+* As a logged in user, I want to like any list of my own or of any user that I follow.
+* When I'm on any list modal of my own or of any user that I follow:
+  * I can like the list with an easy to find button.
+
 ### Viewing Likes
 
+* As a logged in user, I want to like any list of my own or of any user that I follow.
+* When I'm on any list modal of my own or of any user that I follow:
+  * I can see the total amount of likes for that list.
+
 ### Deleting Likes
+
+* As a logged in user, I want to unlike any list of my own or of any user that I follow.
+* When I'm on any list modal of my own or of any user that I follow:
+  * I can unlike the list with an easy to find button.
 
 ## Followings
 
 ### Creating Followings
 
+* As a logged in user, I want to follow other users.
+* When I'm on the `/:username` page:
+  * I can follow the user with an easy to find button.
+
 ### Viewing Followings
 
+* As a logged in user, I want to know how many followers and following a user has.
+* When I'm on the `/:username` page:
+  * I can see the total amount of following.
+  * I can see the total amount of followers.
+
 ### Deleting Followings
+
+* As a logged in user, I want to unfollow other users.
+* When I'm on the `/:username` page:
+  * I can unfollow the user with an easy to find button.
 

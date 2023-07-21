@@ -44,10 +44,10 @@
       * redirects to EditProfilePage
     * If on user that I follow's Profile, Following button
     * If on public or private user's Profile, Follow button
-  * # of Posts
-  * # of Followers
+  * \# of Posts
+  * \# of Followers
     * opens UserListModal
-  * # of Following
+  * \# of Following
     * opens UserListModal
   * Name
   * Bio
@@ -150,7 +150,7 @@
   * Like icon
   * Comment icon
     * opens ListModal
-  * # of Likes
+  * \# of Likes
     * opens UserListModal
   * Username + Caption
     * redirects to ProfilePage
@@ -159,7 +159,7 @@
 * If on ProfilePage
   * List only
     * opens ListModal
-  * on hover: # of Likes, # of Comments
+  * on hover: \# of Likes, \# of Comments
 
 ### ListModal
 
@@ -174,7 +174,7 @@
   * redirects to ProfilePage
 * Like icon
 * Comment icon
-* # of Likes
+* \# of Likes
   * opens UserListModal
 * Comment Form
   * Add a comment...

@@ -6,7 +6,7 @@
 * When I'm on the `/signup` page:
   * I can enter my email, username, name, bio, and preferred password on a clearly laid out form.
   * I can upload an image to set as my profile picture on the same form.
-  * I cant set my profile as public or private on the same form.
+  * I can set my profile as public or private on the same form.
   * I want the website to log me in upon successful completion of the sign-up form and be redirected to my Profile Page.
 * When I enter invalid data on the sign-up form:
   * I want the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -30,7 +30,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button inside the profile button's dropdown menu.
 * When I'm on any page:
-  * I can log out of my account and be redirected to the Explore Page.
+  * I can log out of my account and be redirected to the About Page.
 
 ## Lists
 
@@ -50,7 +50,7 @@
   * I can see all the lists of users that I am following in chronological order (most recent on top).
 * When I'm on the `/:username` page:
   * I can see all the lists of a single user that I am following in chronological order (most recent on top).
-* As a logged in or logged out user, I want to see trending/popular lists of any public users. 
+* As a logged in user, I want to see trending/popular lists of any public users. 
 * When I'm on the `/explore` page:
   * I can see a random assortment of 9 lists from all public users.
   * I can see the top 3 most-liked lists from all public users.
@@ -77,28 +77,28 @@
 
 ### Creating Comments
 
-* As a logged in user, I want to add comments to any list of my own or of any user I follow.
-* When I'm on the `/` page:
+* As a logged in user, I want to add comments to any list of my own, of any user I follow, or of any public user.
+* When I'm on the `/` or `/explore` page:
   * I can add comments to any of the lists of users that I am following.
-* When I'm on any list modal of my own or of any user that I follow:
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can add comments to any of the lists.
 
 ### Viewing Comments
 
-* As a logged in user, I want to see all the comments of any list of my own or of any user that I follow.
-* When I'm on any list modal of my own or of any user that I follow:
+* As a logged in user, I want to see all the comments of any list of my own, of any user I follow, or of any public user.
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can see all comments of any of the lists.
 
 ### Updating Comments
 
 * As a logged in user, I want to update any comment of my own.
-* When I'm on any list modal of my own or of any user that I follow:
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can edit comments on a clearly laid out form in-place of the original comment.
 
 ### Deleting Comments
 
 * As a logged in user, I want to delete any comment of my own.
-* When I'm on any list modal of my own or of any user that I follow:
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can delete comments with an easy to find button.
 
 ## Likes
@@ -106,19 +106,19 @@
 ### Creating Likes
 
 * As a logged in user, I want to like any list of my own or of any user that I follow.
-* When I'm on any list modal of my own or of any user that I follow:
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can like the list with an easy to find button.
 
 ### Viewing Likes
 
 * As a logged in user, I want to like any list of my own or of any user that I follow.
-* When I'm on any list modal of my own or of any user that I follow:
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can see the total amount of likes for that list.
 
 ### Deleting Likes
 
 * As a logged in user, I want to unlike any list of my own or of any user that I follow.
-* When I'm on any list modal of my own or of any user that I follow:
+* When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can unlike the list with an easy to find button.
 
 ## Followings

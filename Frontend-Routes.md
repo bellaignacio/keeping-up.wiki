@@ -1,18 +1,204 @@
 ### AboutPage `/about`
+
+* NavigationBar
+* Introduction statement: Purpose, Mission, etc.
+* Feature presentations
+  * GIF of list creation
+  * GIF of list completion
+  * GIF of HomePage
+ 
 ### LoginPage `/login`
+
+* NavigationBar
+* Login Form
+  * Email or Username
+  * Password
+  * Login button
+    * redirects to ProfilePage
+  * Demo User button
+    * redirects to ProfilePage
+
 ### SignupPage `/signup`
+
+* NavigationBar
+* Signup Form
+  * Email
+  * Username
+  * Name
+  * Bio
+  * Image URL
+  * Public or Private
+  * Password
+  * Confirm Password
+  * Signup button
+    * redirects to ProfilePage
+
 ### ProfilePage `/:username`
-### (later) EditProfilePage `/:username/edit`
+
+* NavigationBar
+* Header
+  * Image
+  * Username
+  * Button
+    * If on my own Profile, Edit Profile button
+      * redirects to EditProfilePage
+    * If on user that I follow's Profile, Following button
+    * If on public or private user's Profile, Follow button
+  * # of Posts
+  * # of Followers
+    * opens UserListModal
+  * # of Following
+    * opens UserListModal
+  * Name
+  * Bio
+* ListTiles (if public or following)
+
 ### HomePage `/`
-### (later) ExplorePage `/explore`
+
+* NavigationBar
+* FollowingBar
+* ListTiles
+
 ### CreateListPage `/lists/new`
+
+* NavigationBar
+* Create List Form
+  * Caption
+  * Image URL
+  * Title + Text Editor
+  * List Items + Text Editor
+  * Completion Style + Text Editor
+  * Post button
+    * redirects to ProfilePage
+
 ### EditListPage `/lists/:list_id/edit`
 
+* NavigationBar
+* Edit List Form
+  * Caption
+  * Image URL
+  * Title + Text Editor
+  * List Items + Text Editor
+  * Completion Style + Text Editor
+  * Save button
+    * redirects to ProfilePage
+  * Cancel button
+    * redirects to ProfilePage
+
+### (later) EditProfilePage `/:username/edit`
+
+* NavigationBar
+* Edit User Form
+  * Username
+  * Name
+  * Bio
+  * Image URL
+  * Public or Private
+  * Save button
+    * redirects to ProfilePage
+  * Cancel button
+    * redirects to ProfilePage
+
+### (later) ExplorePage `/explore`
+
+* NavigationBar
+* ListTiles
+
 ### NavigationBar
+
+* If logged in (side)
+  * KeepingUp icon
+    * redirects to HomePage
+  * Home icon
+    * redirects to HomePage
+  * Explore icon
+    * redirects to ExplorePage
+  * Create icon
+    * redirect to CreateListPage
+  * Profile icon
+    * redirects to ProfilePage
+  * Menu icon
+    * opens ProfileMenu
+* If logged out (top)
+  * KeepingUp icon + title
+    * redirects to AboutPage
+  * Login button
+    * redirects to LoginPage
+  * Signup button 
+    * redirects to SignupPage
+
 ### ProfileMenu
+
+* Settings button
+  * redirects to EditProfilePage
+* Logout button
+  * redirects to AboutPage
+
 ### FollowingBar
+
+* First: own Image + Username
+  * redirects to ProfilePage
+* Rest: Image + Username of following
+  * redirects to ProfilePage
+
 ### ListTile
+
+* If on HomePage or ExplorePage
+  * Image + Username
+    * redirects to ProfilePage
+  * List
+  * Like icon
+  * Comment icon
+    * opens ListModal
+  * # of Likes
+    * opens UserListModal
+  * Username + Caption
+    * redirects to ProfilePage
+  * Comment Form
+    * Add a comment...
+* If on ProfilePage
+  * List only
+    * opens ListModal
+  * on hover: # of Likes, # of Comments
+
 ### ListModal
+
+* List
+* Image + Username
+  * redirects to ProfilePage
+* Settings icon (if own list)
+  * opens ListSettingsModal
+* Username + Caption
+  * redirects to ProfilePage
+* Username + Comment
+  * redirects to ProfilePage
+* Like icon
+* Comment icon
+* # of Likes
+  * opens UserListModal
+* Comment Form
+  * Add a comment...
+
 ### ListSettingsModal
+
+* Delete button
+  * opens DeleteListModal
+* Edit button
+  * redirects to EditListPage
+* Hide like count button
+* Cancel button
+
 ### DeleteListModal
+
+* Delete list?
+* Are you sure you want to delete this post?
+* Delete button
+  * redirects to ProfilePage
+* Cancel button
+
+### UserListModal
+
+* Title
+* Image + Username + Name
+* Remove or Follow or Follow Back button
 

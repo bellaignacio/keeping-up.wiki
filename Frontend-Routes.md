@@ -44,7 +44,7 @@
       * redirects to EditProfilePage
     * If on user that I follow's Profile, Following button
     * If on public or private user's Profile, Follow button
-  * \# of Posts
+  * \# of Lists
   * \# of Followers
     * opens UserListModal
   * \# of Following
@@ -191,7 +191,7 @@
 ### DeleteListModal
 
 * Delete list?
-* Are you sure you want to delete this post?
+* Are you sure you want to delete this list?
 * Delete button
   * redirects to ProfilePage
 * Cancel button

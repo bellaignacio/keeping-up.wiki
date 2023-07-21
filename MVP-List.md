@@ -4,15 +4,15 @@ KeepingUp, an Instagram-style clone, is a website for users to share their curre
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like creating lists and comments).
+* Users can't use any features without logging in.
 * Logged in users are directed to their profile page which displays their own lists.
-* Logged out users are directed to an explore page displaying several popular lists.
+* Logged out users are directed to an about page introducing the website.
 
 ## 2. Lists
 
 * Logged in users can post lists.
 * Logged in users can edit and delete their own lists.
-* All users can view a sampling of the most popular lists.
+* Logged in users can view a sampling of the most popular lists.
 * Logged in users can view their following's lists.
 
 ## 3. Comments
@@ -25,7 +25,7 @@ KeepingUp, an Instagram-style clone, is a website for users to share their curre
 
 * Logged in users can like lists.
 * Logged in users can remove their own like from lists.
-* All users can see how many users have liked a list.
+* Logged in users can see how many users have liked a list.
 
 ## 5. Followings
 

@@ -1,29 +1,29 @@
 user object
 `{
-    id
-    email
-    username
-    name
-    bio
-    image_url
-    is_public
-    hashed_password
+    id,
+    email,
+    username,
+    name,
+    bio,
+    image_url,
+    is_public,
+    hashed_password,
     followings: [
         { user object },
         { user object },
         ...
-    ]
+    ],
     followers: [
         { user object },
         { user object },
         ...      
-    ]
+    ],
     lists: [
         { list object },
         { list object },
         ...
-    ]
-    created_at
+    ],
+    created_at,
     updated_at
 }`
 

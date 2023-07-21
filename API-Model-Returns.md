@@ -1,34 +1,34 @@
 user object
-`{
-    id,
-    email,
-    username,
-    name,
-    bio,
-    image_url,
-    is_public,
-    hashed_password,
+```{
+    id
+    email
+    username
+    name
+    bio
+    image_url
+    is_public
+    hashed_password
     followings: [
         { user object },
         { user object },
         ...
-    ],
+    ]
     followers: [
         { user object },
         { user object },
         ...      
-    ],
+    ]
     lists: [
         { list object },
         { list object },
         ...
-    ],
-    created_at,
+    ]
+    created_at
     updated_at
-}`
+}```
 
 following object
-`{
+```{
     id
     user_id
     following_id
@@ -36,10 +36,10 @@ following object
     following: { user object }
     created_at
     updated_at
-}`
+}```
 
 list object
-`{
+```{
     id
     title
     caption
@@ -65,20 +65,20 @@ list object
     ]
     created_at
     updated_at
-}`
+}```
 
 list_item object
-`{
+```{
     id
     description
     list_id
     is_complete
     created_at
     updated_at
-}`
+}```
 
 list_style object
-`{
+```{
     id
     list_id
     title_font
@@ -99,10 +99,10 @@ list_style object
     li_completed_decoration
     created_at
     updated_at
-}`
+}```
 
 comment object
-`{
+```{
     id
     comment
     user_id
@@ -110,14 +110,14 @@ comment object
     user: { user object }
     created_at
     updated_at
-}`
+}```
 
 like object
-`{
+```{
     id
     user_id
     list_id
     user: { user object }
     created_at
     updated_at
-}`
+}```

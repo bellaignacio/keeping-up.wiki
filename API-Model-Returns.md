@@ -8,7 +8,6 @@
     bio,
     image_url,
     is_public,
-    hashed_password,
     followings: [
         { user object },
         { user object },

@@ -29,7 +29,7 @@
 }
 ```
 
-### following object
+### follows object
 ```
 {
     id,

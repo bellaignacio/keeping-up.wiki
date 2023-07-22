@@ -48,7 +48,6 @@
     id,
     title,
     caption,
-    image_url,
     order,
     user_id,
     user: { user object },
@@ -90,6 +89,7 @@
 {
     id,
     list_id,
+    image_url,
     title_font,
     title_size,
     title_style,

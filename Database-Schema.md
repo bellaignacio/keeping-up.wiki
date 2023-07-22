@@ -35,7 +35,6 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 | id          | integer   | not null, primary key |
 | title        | string    | not null              |
 | caption        | string    | not null              |
-| image_url        | string    |               |
 | order        | string    | not null              |
 | user_id      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
@@ -62,6 +61,7 @@ https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | list_id      | integer   | not null, foreign key |
+| image_url        | string    |               |
 | title_font | string | |
 | title_size | string | | 
 | title_style | string | |

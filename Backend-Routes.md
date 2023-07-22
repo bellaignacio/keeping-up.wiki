@@ -55,7 +55,7 @@
 * A logged in user can view all likes of a single list.
   * `GET /api/likes/:list_id`
 
-## Followings
+## Follows
 
 * A logged in user can follow another user.
   * `POST /api/follows/:user_id`

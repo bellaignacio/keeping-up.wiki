@@ -117,8 +117,8 @@
     id,
     comment,
     user_id,
-    list_id,
     user: { user object },
+    list_id,
     created_at,
     updated_at
 }
@@ -129,8 +129,8 @@
 {
     id,
     user_id,
-    list_id,
     user: { user object },
+    list_id,
     created_at,
     updated_at
 }

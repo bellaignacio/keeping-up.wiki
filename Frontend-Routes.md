@@ -3,9 +3,9 @@
 * NavigationBar
 * Introduction statement: Purpose, Mission, etc.
 * Feature presentations
-  * GIF of list creation
-  * GIF of list completion
-  * GIF of HomePage
+  * GIF/Video of list creation
+  * GIF/Video of list completion
+  * GIF/Video of HomePage
  
 ### LoginPage `/login`
 
@@ -43,7 +43,9 @@
     * If on my own Profile, Edit Profile button
       * redirects to EditProfilePage
     * If on user that I follow's Profile, Following button
+      * opens FollowModal
     * If on public or private user's Profile, Follow button
+      * opens FollowModal
   * \# of Lists
   * \# of Followers
     * opens UserListModal
@@ -51,13 +53,14 @@
     * opens UserListModal
   * Name
   * Bio
-* ListTiles (if public or following)
+* ListTiles of user (if public or following)
+  * If private, show "This Account is Private / Follow to see their lists."
 
 ### HomePage `/`
 
 * NavigationBar
 * FollowingBar
-* ListTiles
+* ListTiles for users that I follow
 
 ### CreateListPage `/lists/new`
 
@@ -69,6 +72,8 @@
   * List Items + Text Editor
   * Completion Style + Text Editor
   * Post button
+    * redirects to ProfilePage
+  * Cancel button
     * redirects to ProfilePage
 
 ### EditListPage `/lists/:list_id/edit`
@@ -102,11 +107,11 @@
 ### (later) ExplorePage `/explore`
 
 * NavigationBar
-* ListTiles
+* ListTiles for public users that I do not follow
 
 ### NavigationBar
 
-* If logged in (side)
+* If logged in (left-side)
   * KeepingUp icon
     * redirects to HomePage
   * Home icon
@@ -115,7 +120,7 @@
     * redirects to ExplorePage
   * Create icon
     * redirect to CreateListPage
-  * Profile icon
+  * Profile icon/image
     * redirects to ProfilePage
   * Menu icon
     * opens ProfileMenu
@@ -172,6 +177,10 @@
   * redirects to ProfilePage
 * Username + Comment
   * redirects to ProfilePage
+  * Edit Comment button
+    * opens EditCommentModal
+  * Delete Comment button
+    * opens DeleteCommentModal
 * Like icon
 * Comment icon
 * \# of Likes
@@ -185,7 +194,7 @@
   * opens DeleteListModal
 * Edit button
   * redirects to EditListPage
-* Hide like count button
+* (later) Hide like count button
 * Cancel button
 
 ### DeleteListModal
@@ -200,5 +209,36 @@
 
 * Title
 * Image + Username + Name
-* Remove or Follow or Follow Back button
+  * redirects to ProfilePage
+* If own followers list, show Remove button
+  * opens FollowModal
+* If following, show Following button
+  * opens FollowModal
+* If not following, show Follow button
+  * opens FollowModal
+
+### FollowModal
+
+* Image + Username
+* If following, show "Unfollow?"
+* If not following, show "Follow?"
+* If removing a follower, show "Remove follower?"
+* Cancel button
+
+### EditCommentModal
+
+* Edit Comment Form
+* Save button
+  * reopens to ListModal
+* Cancel button
+
+### Delete CommentModal
+
+* Delete comment?
+* Are you sure you want to delete this comment?
+* Delete button
+  * reopens to ListModal
+* Cancel button
+
+
 

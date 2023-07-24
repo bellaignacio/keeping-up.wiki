@@ -97,7 +97,7 @@
 
 ### Deleting Comments
 
-* As a logged in user, I want to delete any comment of my own.
+* As a logged in user, I want to delete any comment of my own or any comments from any list of my own.
 * When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can delete comments with an easy to find button.
 
@@ -105,40 +105,43 @@
 
 ### Creating Likes
 
-* As a logged in user, I want to like any list of my own or of any user that I follow.
+* As a logged in user, I want to like any list of my own, of any user that I follow, or of any public user.
 * When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can like the list with an easy to find button.
 
 ### Viewing Likes
 
-* As a logged in user, I want to like any list of my own or of any user that I follow.
+* As a logged in user, I want to like any list of my own or of any user that I follow, or of any public user.
 * When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can see the total amount of likes for that list.
 
 ### Deleting Likes
 
-* As a logged in user, I want to unlike any list of my own or of any user that I follow.
+* As a logged in user, I want to unlike any list of my own or of any user that I follow, or of any public user.
 * When I'm on any list modal of my own, of any user I follow, or of any public user.
   * I can unlike the list with an easy to find button.
 
-## Followings
+## Follows
 
-### Creating Followings
+### Creating Follows
 
 * As a logged in user, I want to follow other users.
 * When I'm on the `/:username` page:
   * I can follow the user with an easy to find button.
 
-### Viewing Followings
+### Viewing Follows
 
 * As a logged in user, I want to know how many followers and following a user has.
 * When I'm on the `/:username` page:
   * I can see the total amount of following.
   * I can see the total amount of followers.
 
-### Deleting Followings
+### Deleting Follows
 
 * As a logged in user, I want to unfollow other users.
 * When I'm on the `/:username` page:
   * I can unfollow the user with an easy to find button.
+* As a logged in user, I want to remove any of my followers.
+* When I'm on the `/:username` page:
+  * I can remove the follower with an easy to find button.
 

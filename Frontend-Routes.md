@@ -169,6 +169,7 @@
 ### ListModal
 
 * List
+  * If own list, allow completion of list items
 * Image + Username
   * redirects to ProfilePage
 * Settings icon (if own list)

@@ -177,9 +177,9 @@
   * redirects to ProfilePage
 * Username + Comment
   * redirects to ProfilePage
-  * Edit Comment button
+  * Edit Comment button (if own comment)
     * opens EditCommentModal
-  * Delete Comment button
+  * Delete Comment button (if own comment or own list)
     * opens DeleteCommentModal
 * Like icon
 * Comment icon
@@ -196,6 +196,7 @@
   * redirects to EditListPage
 * (later) Hide like count button
 * Cancel button
+  * closes modal
 
 ### DeleteListModal
 
@@ -204,6 +205,7 @@
 * Delete button
   * redirects to ProfilePage
 * Cancel button
+  * closes modal
 
 ### UserListModal
 
@@ -224,6 +226,7 @@
 * If not following, show "Follow?"
 * If removing a follower, show "Remove follower?"
 * Cancel button
+  * closes modal
 
 ### EditCommentModal
 
@@ -231,6 +234,7 @@
 * Save button
   * reopens to ListModal
 * Cancel button
+  * closes modal
 
 ### Delete CommentModal
 
@@ -239,6 +243,7 @@
 * Delete button
   * reopens to ListModal
 * Cancel button
+  * closes modal
 
 
 

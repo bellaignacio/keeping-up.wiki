@@ -19,6 +19,7 @@ KeepingUp, an Instagram-style clone, is a website for users to share their curre
 
 * Logged in users can post comments on lists.
 * Logged in users can edit and delete their own comments.
+* Logged in users can delete any comments from their own lists.
 * Logged in users can view comments on lists.
 
 ## 4. Likes

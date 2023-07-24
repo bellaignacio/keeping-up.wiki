@@ -1,5 +1,3 @@
-KeepingUp, an Instagram-style clone, is a website for users to share their current activities in the form of to-do lists and to foster an environment of accountability and encouragement within their following/follower group.
-
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.

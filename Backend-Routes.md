@@ -9,7 +9,7 @@
 
 ## Users
 
-* A logged in user can edit their own information.
+* (later) A logged in user can edit their own information.
   * `PUT /api/users/:user_id`
 * A logged in user can view all public users.
   * `GET /api/users/public`

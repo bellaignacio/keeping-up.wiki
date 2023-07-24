@@ -41,7 +41,7 @@
   * `POST /api/comments/:list_id`
 * A logged in user can update their own comment.
   * `PUT /api/comments/:comment_id`
-* A logged in user can delete their own comment.
+* A logged in user can delete their own comment or any comment on their own list.
   * `DELETE /api/comments/:comment_id`
 * A logged in user can view a single list's comments.
   * `GET /api/comments/:list_id`
@@ -61,4 +61,6 @@
   * `POST /api/follows/:user_id`
 * A logged in user can unfollow another user.
   * `DELETE /api/follows/:user_id`
+* A logged in user can remove a follower.
+  * `DELETE /api/follows/remove/:user_id`
 

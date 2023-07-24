@@ -23,6 +23,9 @@
         { list object },
         ...
     ],
+    total_lists,
+    total_followings,
+    total_followers,
     created_at,
     updated_at
 }
@@ -34,8 +37,6 @@
     id,
     user_id,
     following_id,
-    user: { user object },
-    following: { user object },
     created_at,
     updated_at
 }
@@ -66,6 +67,8 @@
         { like object }, 
         ...
     ],
+    total_likes,
+    total_comments,
     created_at,
     updated_at
 }

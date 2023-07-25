@@ -14,7 +14,7 @@
 * A logged in user can view all public users.
   * `GET /api/users/public`
 * A logged in user can view all users they follow.
-  * `GET /api/users/following`
+  * `GET /api/users/followings`
 * A logged in user can view all users that follow them.
   * `GET /api/users/followers`
 * A logged in user can view a single user.
@@ -31,7 +31,7 @@
 * A logged in user can view all public lists.
   * `GET /api/lists/public`
 * A logged in user can view all lists of users they follow.
-  * `GET /api/lists/following`
+  * `GET /api/lists/followings`
 * A logged in user can view a single list.
   * `GET /api/lists/:list_id`
 

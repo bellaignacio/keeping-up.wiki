@@ -9,8 +9,6 @@
 
 ## Users
 
-* (later) A logged in user can edit their own information.
-  * `PUT /api/users/:user_id`
 * A logged in user can view all public users that they do not already follow.
   * `GET /api/users/public`
 * A logged in user can view all users they follow.

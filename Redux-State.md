@@ -33,7 +33,7 @@
             7: { list object },
             ...
         },
-        currentLists: {
+        profileLists: {
             6: { list object },
             8: { list object },
             ...

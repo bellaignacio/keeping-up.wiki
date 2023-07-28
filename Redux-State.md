@@ -1,38 +1,40 @@
-```
+```javascript
 {
     session: {
         user: { user object }
     },
 
-    profile: {
-        user: { user object },
-        lists: {
-            #: { list object },
-            #: { list object },
-            ...
-        }
-    },
-
-    public: {
-        users: { 
+    user: {
+        followings: { 
             #: { user object },
             #: { user object },
             ...
         },
-        lists: {
-            #: { list object },
-            #: { list object },
-            ...
-        }
-    },
-
-    following: {
-        users: { 
+        followers: { 
             #: { user object },
             #: { user object },
             ...
         },
-        lists: {
+        public: { 
+            #: { user object },
+            #: { user object },
+            ...
+        },
+        profile: { user object }
+    },
+
+    list: {
+        followings: {
+            #: { list object },
+            #: { list object },
+            ...
+        },
+        public: {
+            #: { list object },
+            #: { list object },
+            ...
+        },
+        profile: {
             #: { list object },
             #: { list object },
             ...

@@ -38,7 +38,8 @@
             #: { list object },
             #: { list object },
             ...
-        }
+        },
+        current: { list object }
     }
 }
 ```

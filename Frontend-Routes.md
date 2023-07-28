@@ -72,7 +72,7 @@
   * List Items + Text Editor
   * Completion Style + Text Editor
   * Post button
-    * redirects to ProfilePage
+    * redirects to ListPage
   * Cancel button
     * redirects to ProfilePage
 

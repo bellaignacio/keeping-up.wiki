@@ -76,6 +76,30 @@
   * Cancel button
     * redirects to ProfilePage
 
+### ListPage `/lists/:list_id`
+
+* NavigationBar
+* List
+  * If own list, allow completion of list items
+* Image + Username
+  * redirects to ProfilePage
+* Settings icon (if own list)
+  * opens ListSettingsModal
+* Username + Caption
+  * redirects to ProfilePage
+* Username + Comment
+  * redirects to ProfilePage
+  * Edit Comment button (if own comment)
+    * opens EditCommentModal
+  * Delete Comment button (if own comment or own list)
+    * opens DeleteCommentModal
+* Like icon
+* Comment icon
+* \# of Likes
+  * opens UserListModal
+* Comment Form
+  * Add a comment...
+
 ### EditListPage `/lists/:list_id/edit`
 
 * NavigationBar
@@ -154,7 +178,7 @@
   * List
   * Like icon
   * Comment icon
-    * opens ListModal
+    * redirects to ListPage
   * \# of Likes
     * opens UserListModal
   * Username + Caption
@@ -163,31 +187,8 @@
     * Add a comment...
 * If on ProfilePage
   * List only
-    * opens ListModal
+    * redirects to ListPage
   * on hover: \# of Likes, \# of Comments
-
-### ListModal
-
-* List
-  * If own list, allow completion of list items
-* Image + Username
-  * redirects to ProfilePage
-* Settings icon (if own list)
-  * opens ListSettingsModal
-* Username + Caption
-  * redirects to ProfilePage
-* Username + Comment
-  * redirects to ProfilePage
-  * Edit Comment button (if own comment)
-    * opens EditCommentModal
-  * Delete Comment button (if own comment or own list)
-    * opens DeleteCommentModal
-* Like icon
-* Comment icon
-* \# of Likes
-  * opens UserListModal
-* Comment Form
-  * Add a comment...
 
 ### ListSettingsModal
 
@@ -233,7 +234,7 @@
 
 * Edit Comment Form
 * Save button
-  * reopens to ListModal
+  * redirects to ListPage
 * Cancel button
   * closes modal
 
@@ -242,7 +243,7 @@
 * Delete comment?
 * Are you sure you want to delete this comment?
 * Delete button
-  * reopens to ListModal
+  * redirects to ListPage
 * Cancel button
   * closes modal
 

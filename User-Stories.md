@@ -58,7 +58,7 @@
 ### Updating Lists
 
 * As a logged in user, I want to update any list of my own.
-* When I'm on any list modal of my own:
+* When I'm on any list page of my own:
   * I can toggle completion of list items.
   * I can click a button to edit the list.
 * When I'm on the `/lists/:id/edit` page:
@@ -70,7 +70,7 @@
 ### Deleting Lists
 
 * As a logged in user, I want to delete any list of my own.
-* When I'm on any list modal of my own:
+* When I'm on any list page of my own:
   * I can click a button to delete the list.
 
 ## Comments
@@ -80,25 +80,25 @@
 * As a logged in user, I want to add comments to any list of my own, of any user I follow, or of any public user.
 * When I'm on the `/` or `/explore` page:
   * I can add comments to any of the lists of users that I am following.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can add comments to any of the lists.
 
 ### Viewing Comments
 
 * As a logged in user, I want to see all the comments of any list of my own, of any user I follow, or of any public user.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can see all comments of any of the lists.
 
 ### Updating Comments
 
 * As a logged in user, I want to update any comment of my own.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can edit comments on a clearly laid out form in-place of the original comment.
 
 ### Deleting Comments
 
 * As a logged in user, I want to delete any comment of my own or any comments from any list of my own.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can delete comments with an easy to find button.
 
 ## Likes
@@ -106,19 +106,19 @@
 ### Creating Likes
 
 * As a logged in user, I want to like any list of my own, of any user that I follow, or of any public user.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can like the list with an easy to find button.
 
 ### Viewing Likes
 
 * As a logged in user, I want to like any list of my own or of any user that I follow, or of any public user.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can see the total amount of likes for that list.
 
 ### Deleting Likes
 
 * As a logged in user, I want to unlike any list of my own or of any user that I follow, or of any public user.
-* When I'm on any list modal of my own, of any user I follow, or of any public user.
+* When I'm on any list page of my own, of any user I follow, or of any public user.
   * I can unlike the list with an easy to find button.
 
 ## Follows

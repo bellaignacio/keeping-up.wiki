@@ -1,6 +1,7 @@
 ### AboutPage `/about`
 
 * NavigationBar
+* Large Favicon/Logo
 * Introduction statement: Purpose, Mission, etc.
 * Feature presentations
   * GIF/Video of list creation
@@ -11,7 +12,7 @@
 
 * NavigationBar
 * Login Form
-  * Email or Username
+  * Credentials: Email or Username
   * Password
   * Login button
     * redirects to ProfilePage
@@ -55,6 +56,8 @@
   * Bio
 * ListTiles of user (if public or following)
   * If private, show "This Account is Private / Follow to see their lists."
+  * If on my own Profile, and there are no lists, show Create My First List button
+    * redirects to CreateListPage
 
 ### HomePage `/`
 
@@ -80,7 +83,7 @@
 
 * NavigationBar
 * List
-  * If own list, allow completion of list items
+  * If own list, allow toggle completion of list items
 * Image + Username
   * redirects to ProfilePage
 * Settings icon (if own list)
@@ -108,13 +111,14 @@
   * Image URL
   * Title + Text Editor
   * List Items + Text Editor
+    * disable/read only list items text
   * Completion Style + Text Editor
   * Save button
     * redirects to ListPage
   * Cancel button
     * redirects to ProfilePage
 
-### (later) EditProfilePage `/:username/edit`
+### EditProfilePage `/:username/edit`
 
 * NavigationBar
 * Edit User Form
@@ -128,7 +132,7 @@
   * Cancel button
     * redirects to ProfilePage
 
-### (later) ExplorePage `/explore`
+### ExplorePage `/explore`
 
 * NavigationBar
 * ListTiles for public users that I do not follow
@@ -238,7 +242,7 @@
 * Cancel button
   * closes modal
 
-### Delete CommentModal
+### DeleteCommentModal
 
 * Delete comment?
 * Are you sure you want to delete this comment?

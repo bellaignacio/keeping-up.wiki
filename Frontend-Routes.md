@@ -8,7 +8,7 @@
   * GIF/Video of list completion
   * GIF/Video of HomePage
  
-### LoginPage `/login`
+### LoginFormPage `/login`
 
 * NavigationBar
 * Login Form
@@ -19,7 +19,7 @@
   * Demo User button
     * redirects to ProfilePage
 
-### SignupPage `/signup`
+### SignupFormPage `/signup`
 
 * NavigationBar
 * Signup Form
@@ -151,7 +151,7 @@
   * Profile icon/image
     * redirects to ProfilePage
   * Menu icon
-    * opens ProfileMenu
+    * opens ProfileButton
 * If logged out (top)
   * KeepingUp icon + title
     * redirects to AboutPage
@@ -160,7 +160,7 @@
   * Signup button 
     * redirects to SignupPage
 
-### ProfileMenu
+### ProfileButton
 
 * Settings button
   * redirects to EditProfilePage

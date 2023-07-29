@@ -110,7 +110,7 @@
   * List Items + Text Editor
   * Completion Style + Text Editor
   * Save button
-    * redirects to ProfilePage
+    * redirects to ListPage
   * Cancel button
     * redirects to ProfilePage
 

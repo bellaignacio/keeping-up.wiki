@@ -31,17 +31,6 @@
 }
 ```
 
-### follows object
-```
-{
-    id,
-    user_id,
-    following_id,
-    created_at,
-    updated_at
-}
-```
-
 ### list object
 ```
 {

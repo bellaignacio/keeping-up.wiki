@@ -34,8 +34,8 @@
 
 ## 6. Bonus Features
 
-* Users can add, remove, or reorder list items (currently, only toggling completion is allowed)
-* Implement AWS for edit image upload (only implemented for user and list creation)
+* Users can add, remove, or reorder list items (currently, only toggling completion is allowed).
+* Implement AWS for edit image upload (only implemented for user and list creation).
 * Implement WebSocket for notifications.
 * Users must wait for their follow request to be accepted by the other user.
 * Users can form groups to complete lists simultaneously.

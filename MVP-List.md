@@ -1,6 +1,7 @@
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
+* Users can edit their profile information.
 * Users can use a demo log in to try the site.
 * Users can't use any features without logging in.
 * Logged in users are directed to their profile page which displays their own lists.

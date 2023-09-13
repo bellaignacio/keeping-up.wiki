@@ -9,8 +9,7 @@
 ## 2. Lists
 
 * Logged in users can post lists.
-* Logged in users can edit and delete their own lists.
-* (later) Logged in users can view a sampling of the most popular, public lists.
+* Logged in users can edit (toggle, rename, add, remove list items) and delete their own lists.
 * Logged in users can view their following's lists.
 
 ## 3. Comments
@@ -34,10 +33,11 @@
 
 ## 6. Bonus Features
 
-* Users can reorder list items (currently, only toggling completion, adding, removing, renaming are allowed).
+* Users can reorder list items.
 * Implement AWS for edit image upload (only implemented for user and list creation).
+* Randomize list display in Explore Page.
 * Implement WebSocket for notifications.
 * Users must wait for their follow request to be accepted by the other user.
 * Users can form groups to complete lists simultaneously.
 * Users can easily create/copy a list from other users.
-* Users can search for lists by genre.
+* Users can search for lists by title/caption/content.

@@ -35,7 +35,6 @@
 ## 6. Bonus Features
 
 * Users can reorder list items.
-* Implement AWS for edit image upload (only implemented for user and list creation).
 * Randomize list display in Explore Page.
 * Implement WebSocket for notifications.
 * Users must wait for their follow request to be accepted by the other user.

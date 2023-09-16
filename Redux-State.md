@@ -1,7 +1,17 @@
 ```
 {
     session: {
-        user: { user object }
+        user: { user object },
+        users: { 
+            #: { user object },
+            #: { user object },
+            ...
+        },
+        lists: {
+            #: { list object },
+            #: { list object },
+            ...
+        },
     },
 
     user: {

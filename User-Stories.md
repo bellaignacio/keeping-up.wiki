@@ -9,7 +9,7 @@
   * I can set my profile as public or private on the same form.
   * I want the website to log me in upon successful completion of the sign-up form and be redirected to my Profile Page.
 * When I enter invalid data on the sign-up form:
-  * I want the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+  * I want the website to inform me of the validations I failed to pass.
 
 ### Log in
 
@@ -18,7 +18,7 @@
   * I can enter my credentials (email or username) and password on a clearly laid out form.
   * I want the website to log me in upon successful completion of the login form and be redirected to my Profile Page.
 * When I enter invalid data on the login form:
-  * I want the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+  * I want the website to inform me of the validations I failed to pass.
 
 ### Demo User
 
@@ -40,7 +40,7 @@
 * When I'm on the `/lists/new` page:
   * I can enter a title and caption for my list.
   * I can upload an image to set as the background image of my list.
-  * I can enter items for my list (maximum of 40 items per list).
+  * I can enter items for my list.
   * I can customize the style of the title and list items inside of text editors.
 
 ### Viewing Lists
@@ -50,10 +50,9 @@
   * I can see all the lists of users that I am following in chronological order (most recent on top).
 * When I'm on the `/:username` page:
   * I can see all the lists of a single user that I am following in chronological order (most recent on top).
-* As a logged in user, I want to see trending/popular lists of any public users. 
+* As a logged in user, I want to see the lists of any public users. 
 * When I'm on the `/explore` page:
-  * I can see a random assortment of 9 lists from all public users.
-  * I can see the top 3 most-liked lists from all public users.
+  * I can see a random assortment of lists from all public users.
 
 ### Updating Lists
 
@@ -64,7 +63,7 @@
 * When I'm on the `/lists/:id/edit` page:
   * I can change the title and caption for my list.
   * I can upload a new image to set as the background image of my list.
-  * I can add/remove/change/reorder(?) items in my list.
+  * I can add/remove/change/reorder items in my list.
   * I can change the style of the title and list items inside of text editors.
 
 ### Deleting Lists

@@ -37,7 +37,7 @@
 * Logged in users can search for any list via title or caption.
 * Logged in users can search for any user via username or name.
 
-## 7. Bonus Features
+## 7. Future Features
 
 * Users can reorder list items.
 * Implement WebSocket for notifications.

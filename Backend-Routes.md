@@ -9,6 +9,10 @@
 
 ## Users
 
+* A logged in user can update their own information.
+  * `PUT /api/users/:user_id`
+* A logged in user can view all users.
+  * `GET /api/users/all`
 * A logged in user can view all public users that they do not already follow.
   * `GET /api/users/public`
 * A logged in user can view all users they follow.
@@ -22,12 +26,18 @@
 
 * A logged in user can create a new list.
   * `POST /api/lists`
+* A logged in user can create a new list item.
+  * `POST /api/lists/:list_id/items`
 * A logged in user can update their own list and list style.
   * `PUT /api/lists/:list_id`
-* A logged in user can update their own list items.
+* A logged in user can update their own list item.
   * `PUT /api/lists/items/:li_id`
 * A logged in user can delete their own list.
   * `DELETE /api/lists/:list_id`
+* A logged in user can delete their own list item.
+  * `DELETE /api/lists/items/:li_id`
+* A logged in user can view all lists.
+  * `GET /api/lists/all`
 * A logged in user can view all lists of public users that they do not already follow.
   * `GET /api/lists/public`
 * A logged in user can view all lists of users they follow.

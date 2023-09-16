@@ -32,11 +32,15 @@
 * Logged in users can remove followers.
 * Logged in users can view their following and follower lists.
 
-## 6. Bonus Features
+## 6. Search
+
+* Logged in users can search for any list via title or caption.
+* Logged in users can search for any user via username or name.
+
+## 7. Bonus Features
 
 * Users can reorder list items.
 * Implement WebSocket for notifications.
 * Users must wait for their follow request to be accepted by the other user.
-* Users can form groups to complete lists simultaneously.
+* Users can form groups to complete lists collectively.
 * Users can easily create/copy a list from other users.
-* Users can search for lists by title/caption/content.

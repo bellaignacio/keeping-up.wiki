@@ -26,6 +26,17 @@
 * When I'm on the `/login` page:
   * I can click on a Demo User button to log me in and allow me access as a normal user.
 
+### Edit Profile
+
+* As a logged in user, I want to edit my account information via a form.
+* When I'm on the `/:user_id/edit` page:
+  * I can enter a new username, name, and bio on a clearly laid out form.
+  * I can upload a new image to set as my profile picture on the same form.
+  * I can set my profile as public or private on the same form.
+  * I want the website to redirect to my Profile Page upon successful completion of the form.
+* When I enter invalid data on the form:
+  * I want the website to inform me of the validations I failed to pass.
+
 ### Log Out
 
 * As a logged in user, I want to log out via an easy to find log out button inside the profile button's dropdown menu.
@@ -48,7 +59,7 @@
 * As a logged in user, I want to see the lists of users I follow.
 * When I'm on the `/` page:
   * I can see all the lists of users that I am following in chronological order (most recent on top).
-* When I'm on the `/:username` page:
+* When I'm on the `/:user_id` page:
   * I can see all the lists of a single user that I am following in chronological order (most recent on top).
 * As a logged in user, I want to see the lists of any public users. 
 * When I'm on the `/explore` page:
@@ -60,7 +71,7 @@
 * When I'm on any list page of my own:
   * I can toggle completion of list items.
   * I can click a button to edit the list.
-* When I'm on the `/lists/:id/edit` page:
+* When I'm on the `/lists/:list_id/edit` page:
   * I can change the title and caption for my list.
   * I can upload a new image to set as the background image of my list.
   * I can add/remove/change/reorder items in my list.
@@ -125,22 +136,22 @@
 ### Creating Follows
 
 * As a logged in user, I want to follow other users.
-* When I'm on the `/:username` page:
+* When I'm on the `/:user_id` page:
   * I can follow the user with an easy to find button.
 
 ### Viewing Follows
 
 * As a logged in user, I want to know how many followers and following a user has.
-* When I'm on the `/:username` page:
+* When I'm on the `/:user_id` page:
   * I can see the total amount of following.
   * I can see the total amount of followers.
 
 ### Deleting Follows
 
 * As a logged in user, I want to unfollow other users.
-* When I'm on the `/:username` page:
+* When I'm on the `/:user_id` page:
   * I can unfollow the user with an easy to find button.
 * As a logged in user, I want to remove any of my followers.
-* When I'm on the `/:username` page:
+* When I'm on the `/:user_id` page:
   * I can remove the follower with an easy to find button.
 

@@ -155,3 +155,16 @@
 * When I'm on the `/:user_id` page:
   * I can remove the follower with an easy to find button.
 
+## Search
+
+### Searching Lists
+
+* As a logged in user, I want to search for lists.
+* When I'm on any page:
+  * I can search for lists via title or caption.
+
+### Searching Users
+
+* As a logged in user, I want to search for users.
+* When I'm on any page:
+  * I can search for users via username or name.

@@ -36,7 +36,7 @@
   * `DELETE /api/lists/:list_id`
 * A logged in user can delete their own list item.
   * `DELETE /api/lists/items/:li_id`
-* A logged in user can view all lists.
+* A logged in user can view all lists of public users and their own lists.
   * `GET /api/lists/all`
 * A logged in user can view all lists of public users that they do not already follow.
   * `GET /api/lists/public`

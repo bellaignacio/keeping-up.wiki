@@ -42,6 +42,7 @@
 
 ### ListSettingsModal
 
+### DeleteListModal
 
 ### EditListItemsModal
 

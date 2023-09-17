@@ -159,7 +159,7 @@
 
 ### Searching Lists
 
-* As a logged in user, I want to search for lists.
+* As a logged in user, I want to search for any public lists or any list of my own.
 * When I'm on any page:
   * I can search for lists via title or caption.
 

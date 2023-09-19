@@ -63,7 +63,7 @@
   * I can see all the lists of a single user that I am following in chronological order (most recent on top).
 * As a logged in user, I want to see the lists of any public users. 
 * When I'm on the `/explore` page:
-  * I can see a random assortment of lists from all public users.
+  * I can see all the lists of public users that I am not following in chronological order (most recent on top).
 
 ### Updating Lists
 

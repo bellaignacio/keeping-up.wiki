@@ -1,4 +1,4 @@
-[Database Schema Diagram](https://dbdiagram.io/d/64b8740602bd1c4a5e5f0514)
+[Database Schema Diagram](https://dbdiagram.io/d/KeepingUp-Database-Schema-64b8740602bd1c4a5e5f0514)
 
 ## `users`
 
